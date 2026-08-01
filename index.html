@@ -1,0 +1,2289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="theme-color" content="#1b4332">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="青青工作台">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="data:application/json;base64,ewogICJuYW1lIjogIumdkumdkueahOW3peS9nOWPsCIsCiAgInNob3J0X25hbWUiOiAi6Z2S6Z2S5bel5L2c5Y+wIiwKICAiZGVzY3JpcHRpb24iOiAi6Z2S6Z2S55qE5q+P5pelL+avj+WRqC/mr4/mnIjlt6XkvZzlronmjpLjgIHkvJrorr7nuqflvZXlhrPlj7PmtLvkvZPorr7lhbXorrLlhY3lhbblj4jkvKDpn7Plj7Porr7lvbHlkIzooYzljJbkuI7lvZXpn7PmgJ3nu7Tlr7jlm77lt6XkvZzlj7AiLAogICJzdGFydF91cmwiOiAiLi9pbmRleC5odG1sIiwKICAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwKICAib3JpZW50YXRpb24iOiAicG9ydHJhaXQiLAogICJiYWNrZ3JvdW5kX2NvbG9yIjogIiNmMGY0ZjAiLAogICJ0aGVtZV9jb2xvciI6ICIjMWI0MzMyIiwKICAibGFuZyI6ICJ6aC1DTiIsCiAgImljb25zIjogWwogICAgewogICAgICAic3JjIjogImljb24uc3ZnIiwKICAgICAgInNpemVzIjogImFueSIsCiAgICAgICJ0eXBlIjogImltYWdlL3N2Zyt4bWwiLAogICAgICAicHVycG9zZSI6ICJhbnkgbWFza2FibGUiCiAgICB9LAogICAgewogICAgICAic3JjIjogImljb24tMTkyLnBuZyIsCiAgICAgICJzaXplcyI6ICIxOTJ4MTkyIiwKICAgICAgInR5cGUiOiAiaW1hZ2UvcG5nIiwKICAgICAgInB1cnBvc2UiOiAiYW55IG1hc2thYmxlIgogICAgfSwKICAgIHsKICAgICAgInNyYyI6ICJpY29uLTUxMi5wbmciLAogICAgICAic2l6ZXMiOiAiNTEyeDUxMiIsCiAgICAgICJ0eXBlIjogImltYWdlL3BuZyIsCiAgICAgICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSIKICAgIH0KICBdCn0=">
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzJkNmE0ZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMxYjQzMzIiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImxlYWYiIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjNzRjNjlkIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzUyYjc4OCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTIiIGZpbGw9InVybCgjYmcpIi8+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjU2LDI1NikiPgogICAgPHBhdGggZD0iTSAtNzAgNjAgQyAtNzAgLTIwLCAtMzAgLTkwLCA4MCAtMTAwIEMgOTAgLTkwLCA4MCAtMTAsIDMwIDUwIEMgLTEwIDkwLCAtNzAgOTAsIC03MCA2MCBaIiBmaWxsPSJ1cmwoI2xlYWYpIiBvcGFjaXR5PSIwLjk1Ii8+CiAgICA8cGF0aCBkPSJNIC02MCA1MCBDIC0zMCAxMCwgMjAgLTMwLCA3MCAtODUiIHN0cm9rZT0iIzFiNDMzMiIgc3Ryb2tlLXdpZHRoPSI2IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9IjAuNiIvPgogICAgPHBhdGggZD0iTSAtMzAgMzAgTCAyMCAtMTAiIHN0cm9rZT0iIzFiNDMzMiIgc3Ryb2tlLXdpZHRoPSI0IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9IjAuNCIvPgogICAgPHBhdGggZD0iTSAtMTAgNTUgTCAzNSA1IiBzdHJva2U9IiMxYjQzMzIiIHN0cm9rZS13aWR0aD0iNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIwLjQiLz4KICA8L2c+CiAgPHRleHQgeD0iMjU2IiB5PSI0NDAiIGZvbnQtZmFtaWx5PSJQaW5nRmFuZyBTQywgTWljcm9zb2Z0IFlhSGVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjU2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBvcGFjaXR5PSIwLjkyIj7pnZLpnZI8L3RleHQ+Cjwvc3ZnPgo=">
+<title>青青的工作台</title>
+<style>
+  :root {
+    --primary: #2d6a4f;
+    --primary-light: #52b788;
+    --primary-dark: #1b4332;
+    --accent: #74c69d;
+    --success: #40916c;
+    --warning: #d4a373;
+    --danger: #bc4749;
+    --bg: #f0f4f0;
+    --card: #ffffff;
+    --text: #1b2a23;
+    --text-light: #5a6b5f;
+    --border: #cdd9cd;
+    --shadow: 0 2px 12px rgba(27,67,50,0.08);
+    --shadow-hover: 0 6px 24px rgba(45,106,79,0.18);
+    --radius: 14px;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+  }
+  /* 顶部栏 */
+  .header {
+    background: linear-gradient(135deg, #2d6a4f 0%, #1b4332 100%);
+    color: #fff;
+    padding: 22px 32px;
+    box-shadow: 0 4px 20px rgba(27,67,50,0.3);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .header-content {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  .header h1 span { opacity:0.85; font-weight:400; font-size:15px; margin-left:10px;}
+  .header-date {
+    background: rgba(255,255,255,0.18);
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+    backdrop-filter: blur(10px);
+  }
+  /* 进度概览条 */
+  .progress-bar-wrap {
+    max-width: 1280px;
+    margin: 20px auto 0;
+    background: rgba(255,255,255,0.15);
+    border-radius: 30px;
+    height: 8px;
+    overflow: hidden;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent), var(--warning));
+    border-radius: 30px;
+    transition: width 0.5s ease;
+    width: 0%;
+  }
+  .progress-text {
+    font-size: 12px;
+    opacity: 0.9;
+    margin-top: 6px;
+  }
+
+  /* 主容器 */
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 28px 24px 60px;
+  }
+
+  /* Tab 导航 */
+  .tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    background: var(--card);
+    padding: 8px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  .tab-btn {
+    flex: 1;
+    min-width: 130px;
+    padding: 12px 16px;
+    border: none;
+    background: transparent;
+    color: var(--text-light);
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.25s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+  .tab-btn:hover { background: rgba(45,106,79,0.08); color: var(--primary); }
+  .tab-btn.active {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(45,106,79,0.3);
+  }
+  .tab-btn .icon { font-size: 16px; }
+
+  /* 面板 */
+  .panel { display: none; animation: fadeIn 0.4s ease; }
+  .panel.active { display: block; }
+  @keyframes fadeIn { from {opacity:0; transform:translateY(10px);} to {opacity:1; transform:translateY(0);} }
+
+  /* 卡片 */
+  .card {
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+  }
+  .card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .card-title {
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .card-title .emoji { font-size: 22px; }
+
+  /* 任务项 */
+  .task-list { list-style: none; }
+  .task-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 16px;
+    background: #f3f7f3;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    transition: all 0.25s;
+    border-left: 3px solid transparent;
+  }
+  .task-item:hover { background: #e8f0ea; border-left-color: var(--primary-light); }
+  .task-item.done {
+    background: #edf7f0;
+    border-left-color: var(--success);
+  }
+  .task-item.done .task-text { text-decoration: line-through; color: #b2bec3; }
+  .task-checkbox {
+    width: 22px;
+    height: 22px;
+    border: 2px solid var(--primary-light);
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+    transition: all 0.2s;
+    background: #fff;
+  }
+  .task-checkbox.checked {
+    background: var(--success);
+    border-color: var(--success);
+  }
+  .task-checkbox.checked::after {
+    content: "✓";
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+  }
+  .task-content { flex: 1; min-width: 0; }
+  .task-text {
+    font-size: 15px;
+    line-height: 1.6;
+    word-break: break-word;
+  }
+  .task-meta {
+    font-size: 12px;
+    color: var(--text-light);
+    margin-top: 4px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .task-meta .tag {
+    background: var(--primary-light);
+    color: #fff;
+    padding: 1px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+  }
+  .task-meta .priority-high { background: var(--danger); }
+  .task-meta .priority-mid { background: var(--warning); color:#333; }
+  .task-meta .priority-low { background: var(--success); }
+
+  .task-actions { display: flex; gap: 6px; flex-shrink: 0; }
+  .task-actions button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 13px;
+    color: var(--text-light);
+    transition: all 0.2s;
+  }
+  .task-actions button:hover { background: rgba(231,76,60,0.1); color: var(--danger); }
+
+  /* 新增任务区 */
+  .add-task-row {
+    display: flex;
+    gap: 8px;
+    margin-top: 14px;
+    flex-wrap: wrap;
+  }
+  .add-task-row input, .add-task-row select {
+    padding: 10px 14px;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.2s;
+    background: #fff;
+  }
+  .add-task-row input:focus, .add-task-row select:focus { border-color: var(--primary); }
+  .add-task-row input[type="text"] { flex: 1; min-width: 180px; }
+  .btn-add {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .btn-add:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(45,106,79,0.3); }
+
+  /* 统计小条 */
+  .stats-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+  .stat-chip {
+    background: #e8f0ea;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    color: var(--text-light);
+  }
+  .stat-chip b { color: var(--primary); }
+
+  /* 重点人物 */
+  .person-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+  }
+  .person-card {
+    background: #f3f7f3;
+    border-radius: 12px;
+    padding: 18px;
+    border-top: 4px solid var(--primary);
+    transition: all 0.25s;
+  }
+  .person-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); }
+  .person-card .person-name {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .person-card .person-role { font-size: 13px; color: var(--text-light); margin-bottom: 12px; }
+  .person-card .highlight {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--text);
+    background: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    white-space: pre-wrap;
+  }
+  .person-card .actions { display:flex; gap:6px; }
+
+  /* 沟通记录区 */
+  .comm-section {
+    margin-top: 16px;
+    padding: 14px;
+    background: #fff;
+    border-radius: 10px;
+  }
+  .comm-section h4 { font-size: 14px; margin-bottom: 10px; color: var(--primary); }
+  .comm-item {
+    padding: 10px 12px;
+    background: #f3f7f3;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    font-size: 13px;
+    line-height: 1.6;
+    position: relative;
+    padding-right: 30px;
+  }
+  .comm-item .comm-date { font-size: 11px; color: var(--text-light); margin-bottom: 4px; }
+  .comm-item .del-mini {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #b2bec3;
+    font-size: 14px;
+  }
+  .comm-item .del-mini:hover { color: var(--danger); }
+
+  /* 按钮 */
+  .btn {
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: 500;
+  }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-primary:hover { background: var(--primary-dark); }
+  .btn-outline { background: transparent; color: var(--primary); border: 1.5px solid var(--primary); }
+  .btn-outline:hover { background: var(--primary); color:#fff; }
+  .btn-danger { background: transparent; color: var(--danger); border: 1.5px solid var(--danger); }
+  .btn-danger:hover { background: var(--danger); color:#fff; }
+  .btn-sm { padding: 6px 12px; font-size: 12px; }
+
+  /* 录音区 */
+  .recorder-box {
+    background: linear-gradient(135deg, #f3f7f3, #e8f0ea);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 16px;
+  }
+  .rec-btn {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--danger);
+    border: none;
+    cursor: pointer;
+    font-size: 28px;
+    color: #fff;
+    transition: all 0.3s;
+    box-shadow: 0 4px 16px rgba(231,76,60,0.4);
+  }
+  .rec-btn:hover { transform: scale(1.08); }
+  .rec-btn.recording {
+    background: var(--danger);
+    animation: pulse 1.2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(231,76,60,0.5); }
+    50% { box-shadow: 0 0 0 16px rgba(231,76,60,0); }
+  }
+  .rec-status { margin-top: 12px; font-size: 14px; color: var(--text-light); }
+  .rec-timer { font-size: 24px; font-weight: 600; color: var(--danger); margin-top: 6px; font-variant-numeric: tabular-nums; }
+
+  /* 文本输入区 */
+  .text-input-area {
+    width: 100%;
+    min-height: 120px;
+    padding: 14px;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.6;
+    resize: vertical;
+    outline: none;
+    font-family: inherit;
+    transition: border 0.2s;
+  }
+  .text-input-area:focus { border-color: var(--primary); }
+
+  /* 思维导图 */
+  .mindmap-container {
+    background: #f3f7f3;
+    border-radius: 12px;
+    padding: 20px;
+    min-height: 200px;
+    overflow-x: auto;
+  }
+  .mindmap-empty {
+    text-align: center;
+    color: #b2bec3;
+    padding: 40px 20px;
+    font-size: 14px;
+  }
+  .mindmap-tree {
+    font-size: 14px;
+    line-height: 2;
+  }
+  .mm-node {
+    display: inline-block;
+    padding: 4px 12px;
+    margin: 3px 0;
+    border-radius: 8px;
+    background: #fff;
+    border: 1.5px solid var(--border);
+    transition: all 0.2s;
+  }
+  .mm-node.root {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: #fff;
+    border: none;
+    font-weight: 600;
+    font-size: 16px;
+  }
+  .mm-node.branch {
+    background: var(--primary-light);
+    color: #fff;
+    border: none;
+    font-weight: 500;
+  }
+  .mm-node.leaf {
+    background: #fff;
+    color: var(--text);
+  }
+  .mm-children {
+    margin-left: 24px;
+    border-left: 2px dashed var(--border);
+    padding-left: 16px;
+  }
+  .mm-line {
+    color: var(--border);
+    margin: 0 4px;
+  }
+
+  /* 会议记录 */
+  .meeting-item {
+    background: #f3f7f3;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-left: 4px solid var(--accent);
+  }
+  .meeting-item .meeting-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .meeting-item .meeting-title { font-size: 16px; font-weight: 600; }
+  .meeting-item .meeting-date { font-size: 12px; color: var(--text-light); }
+  .meeting-item .meeting-attendees {
+    font-size: 12px;
+    color: var(--primary);
+    margin-bottom: 8px;
+  }
+  .meeting-item .meeting-content {
+    font-size: 14px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    background: #fff;
+    padding: 12px;
+    border-radius: 8px;
+  }
+  .meeting-item .meeting-summary {
+    font-size: 13px;
+    color: var(--text-light);
+    margin-top: 8px;
+    padding: 8px 12px;
+    background: #edf7f0;
+    border-radius: 8px;
+    border-left: 3px solid var(--success);
+  }
+
+  /* 弹窗 */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.4);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(4px);
+  }
+  .modal-overlay.show { display: flex; }
+  .modal {
+    background: #fff;
+    border-radius: 16px;
+    padding: 28px;
+    max-width: 560px;
+    width: 92%;
+    max-height: 88vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  }
+  .modal h3 { font-size: 20px; margin-bottom: 18px; }
+  .modal label {
+    display: block;
+    font-size: 13px;
+    color: var(--text-light);
+    margin-bottom: 6px;
+    margin-top: 14px;
+    font-weight: 500;
+  }
+  .modal input, .modal textarea, .modal select {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    font-size: 14px;
+    outline: none;
+    font-family: inherit;
+  }
+  .modal input:focus, .modal textarea:focus { border-color: var(--primary); }
+  .modal textarea { min-height: 100px; resize: vertical; line-height: 1.6; }
+  .modal-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 22px;
+  }
+
+  /* Toast 提示 */
+  .toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--text);
+    color: #fff;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 14px;
+    z-index: 2000;
+    transition: transform 0.3s ease;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  }
+  .toast.show { transform: translateX(-50%) translateY(0); }
+  .toast.success { background: var(--success); }
+  .toast.error { background: var(--danger); }
+
+  /* 空状态 */
+  .empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #b2bec3;
+  }
+  .empty-state .emoji { font-size: 48px; display:block; margin-bottom:12px; }
+
+  /* 工具栏 */
+  .toolbar {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* 沟通记录整理器 */
+  .comm-parser textarea {
+    width: 100%;
+    min-height: 180px;
+  }
+  .comm-result {
+    margin-top: 16px;
+    background: #f3f7f3;
+    border-radius: 10px;
+    padding: 16px;
+    display: none;
+  }
+  .comm-result.show { display: block; }
+  .comm-result h4 { margin-bottom: 10px; color: var(--primary); }
+  .comm-result .person-block {
+    background: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+  }
+  .comm-result .person-block h5 { color: var(--primary-dark); margin-bottom: 6px; }
+
+  /* 响应式 */
+  @media (max-width: 720px) {
+    .header { padding: 18px 18px; }
+    .header h1 { font-size: 20px; }
+    .header h1 span { display:none; }
+    .container { padding: 18px 14px 40px; }
+    .tab-btn { min-width: 100px; font-size: 13px; padding: 10px 8px; }
+    .card { padding: 18px; }
+    .add-task-row input[type="text"] { width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-content">
+    <h1>🌿 青青的工作台 <span>你的高效工作伙伴</span></h1>
+    <div style="display:flex;align-items:center;gap:10px;">
+      <button class="btn btn-sm" onclick="exportAllData()" style="background:rgba(255,255,255,0.2);color:#fff;border:1px solid rgba(255,255,255,0.3);padding:8px 14px;border-radius:8px;font-size:12px;cursor:pointer;">📤 导出</button>
+      <button class="btn btn-sm" onclick="document.getElementById('importFileInput').click()" style="background:rgba(255,255,255,0.2);color:#fff;border:1px solid rgba(255,255,255,0.3);padding:8px 14px;border-radius:8px;font-size:12px;cursor:pointer;">📥 导入</button>
+      <input type="file" id="importFileInput" accept=".json" style="display:none;" onchange="importAllData(event)">
+      <div class="header-date" id="headerDate"></div>
+    </div>
+  </div>
+  <div class="progress-bar-wrap">
+    <div class="progress-bar-fill" id="globalProgress"></div>
+  </div>
+  <div class="progress-text" id="progressText">今日进度：0%</div>
+</div>
+
+<div class="container">
+
+  <!-- Tab 导航 -->
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="daily"><span class="icon">📅</span>每日计划</button>
+    <button class="tab-btn" data-tab="weekly"><span class="icon">🗓️</span>每周计划</button>
+    <button class="tab-btn" data-tab="monthly"><span class="icon">📆</span>每月计划</button>
+    <button class="tab-btn" data-tab="meetings"><span class="icon">📝</span>日常会议记录</button>
+    <button class="tab-btn" data-tab="comm"><span class="icon">💬</span>微信沟通整理</button>
+    <button class="tab-btn" data-tab="call"><span class="icon">📞</span>通话录音</button>
+  </div>
+
+  <!-- 每日工作计划 -->
+  <div class="panel active" id="panel-daily">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title"><span class="emoji">📅</span>今日工作计划</div>
+        <div class="toolbar">
+          <button class="btn btn-outline btn-sm" onclick="clearDoneTasks('daily')">清除已完成</button>
+        </div>
+      </div>
+      <div class="stats-row" id="dailyStats"></div>
+      <ul class="task-list" id="list-daily"></ul>
+      <div class="add-task-row">
+        <input type="text" id="daily-input" placeholder="输入今日任务，回车添加..." onkeydown="if(event.key==='Enter')addTask('daily')">
+        <select id="daily-priority">
+          <option value="high">🔴 高优先级</option>
+          <option value="mid" selected>🟡 中优先级</option>
+          <option value="low">🟢 低优先级</option>
+        </select>
+        <button class="btn-add" onclick="addTask('daily')">+ 新增任务</button>
+      </div>
+    </div>
+
+    <!-- 重点事项提醒 -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title"><span class="emoji">🔔</span>重点事项提醒</div>
+        <div class="toolbar">
+          <span id="reminderStatus" style="font-size:12px;color:var(--text-light);">⏸ 未开启</span>
+          <button class="btn btn-outline btn-sm" id="reminderToggleBtn" onclick="toggleReminder()">开启提醒</button>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px;">
+        <div>
+          <label style="font-size:13px;color:var(--text-light);display:block;margin-bottom:6px;">⏰ 提醒时间</label>
+          <input type="time" id="reminderTime" value="09:00" style="width:100%;padding:10px;border:1.5px solid var(--border);border-radius:10px;font-size:15px;outline:none;background:#fff;" onchange="saveReminderSetting()">
+        </div>
+        <div>
+          <label style="font-size:13px;color:var(--text-light);display:block;margin-bottom:6px;">🎵 提醒铃声</label>
+          <div style="display:flex;gap:6px;">
+            <select id="reminderSound" style="flex:1;padding:10px;border:1.5px solid var(--border);border-radius:10px;font-size:14px;outline:none;background:#fff;" onchange="saveReminderSetting();previewSound();">
+              <option value="bell">🔔 清脆铃声</option>
+              <option value="chime">🎐 风铃</option>
+              <option value="ding">📌 叮咚</option>
+              <option value="alarm">⏰ 闹钟</option>
+              <option value="birds">🐦 鸟鸣</option>
+              <option value="water">💧 水滴</option>
+              <option value="piano">🎹 钢琴音</option>
+              <option value="soft">🌿 轻柔提示</option>
+            </select>
+            <button class="btn btn-outline btn-sm" onclick="previewSound()" title="试听" style="padding:10px 12px;">▶</button>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <label style="font-size:13px;color:var(--text-light);display:block;margin-bottom:8px;">📌 提醒内容（每行一条重点事项）</label>
+        <textarea id="reminderContent" placeholder="例如：&#10;上午10点前回复客户邮件&#10;下午2点会议准备材料&#10;下班前提交日报" style="width:100%;min-height:80px;padding:12px;border:1.5px solid var(--border);border-radius:10px;font-size:14px;line-height:1.6;resize:vertical;outline:none;font-family:inherit;background:#fff;" onchange="saveReminderSetting()"></textarea>
+      </div>
+
+      <div style="margin-top:12px;padding:10px 14px;background:#edf7f0;border-radius:8px;font-size:12px;color:var(--text-light);line-height:1.6;">
+        💡 <b>使用说明：</b>设置时间和铃声后点「开启提醒」，到达时间会响铃+弹窗（10秒自动消失）。<br>
+        🔔 <b>后台也能提醒：</b>首次开启时会请求「通知权限」，请点<b>允许</b>。这样即使切到其他App，提醒也会弹到手机通知栏并响铃。<br>
+        💤 不方便处理时点「稍后5分钟」可延后提醒。建议将工作台「添加到主屏幕」获得最佳效果。
+      </div>
+    </div>
+  </div>
+
+  <!-- 每周工作计划 -->
+  <div class="panel" id="panel-weekly">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title"><span class="emoji">🗓️</span>本周工作计划</div>
+        <div class="toolbar">
+          <button class="btn btn-outline btn-sm" onclick="clearDoneTasks('weekly')">清除已完成</button>
+        </div>
+      </div>
+      <div class="stats-row" id="weeklyStats"></div>
+      <ul class="task-list" id="list-weekly"></ul>
+      <div class="add-task-row">
+        <input type="text" id="weekly-input" placeholder="输入本周任务..." onkeydown="if(event.key==='Enter')addTask('weekly')">
+        <select id="weekly-priority">
+          <option value="high">🔴 高优先级</option>
+          <option value="mid" selected>🟡 中优先级</option>
+          <option value="low">🟢 低优先级</option>
+        </select>
+        <button class="btn-add" onclick="addTask('weekly')">+ 新增任务</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 每月工作计划 -->
+  <div class="panel" id="panel-monthly">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title"><span class="emoji">📆</span>本月工作计划</div>
+        <div class="toolbar">
+          <button class="btn btn-outline btn-sm" onclick="clearDoneTasks('monthly')">清除已完成</button>
+        </div>
+      </div>
+      <div class="stats-row" id="monthlyStats"></div>
+      <ul class="task-list" id="list-monthly"></ul>
+      <div class="add-task-row">
+        <input type="text" id="monthly-input" placeholder="输入本月任务..." onkeydown="if(event.key==='Enter')addTask('monthly')">
+        <select id="monthly-priority">
+          <option value="high">🔴 高优先级</option>
+          <option value="mid" selected>🟡 中优先级</option>
+          <option value="low">🟢 低优先级</option>
+        </select>
+        <button class="btn-add" onclick="addTask('monthly')">+ 新增任务</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 日常会议记录 -->
+  <div class="panel" id="panel-meetings">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title"><span class="emoji">📝</span>日常会议记录</div>
+        <button class="btn btn-primary btn-sm" onclick="openMeetingModal()">+ 新增会议记录</button>
+      </div>
+      <div id="meetingList"></div>
+    </div>
+  </div>
+
+  <!-- 微信沟通整理 -->
+  <div class="panel" id="panel-comm">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title"><span class="emoji">💬</span>微信沟通记录整理</div>
+        <span style="font-size:12px;color:var(--success);font-weight:500;">⚡ 粘贴即自动整理</span>
+      </div>
+
+      <!-- 大粘贴框 -->
+      <div style="position:relative;">
+        <textarea class="text-input-area" id="commInput" style="min-height:160px;font-size:15px;line-height:1.8;"
+          placeholder="👇 在这里粘贴微信聊天记录（直接 Ctrl+V / 长按粘贴即可）
+
+支持以下格式：
+① 微信多选消息后「合并转发」→ 复制的聊天记录
+② 逐条复制粘贴的对话
+③ 任意「张三：xxxx」格式的文字
+
+粘贴后会自动按人物整理 ↓"
+          onpaste="setTimeout(function(){autoParseComm();},100);"></textarea>
+        <button id="commClearBtn" style="position:absolute;top:10px;right:10px;display:none;background:rgba(0,0,0,0.05);border:none;width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:14px;color:var(--text-light);"
+          onclick="clearCommInput()">✕</button>
+      </div>
+
+      <!-- 快捷操作栏 -->
+      <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;align-items:center;">
+        <button class="btn-add" onclick="autoParseComm()">🔍 重新整理</button>
+        <button class="btn btn-outline" onclick="clearCommInput()">🗑 清空</button>
+        <span style="font-size:12px;color:var(--text-light);margin-left:auto;">💡 支持直接粘贴，无需手动点按钮</span>
+      </div>
+
+      <!-- 整理结果 -->
+      <div id="commResult" style="display:none;margin-top:16px;"></div>
+    </div>
+
+    <!-- 已保存的沟通记录 -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title"><span class="emoji">📚</span>已保存的沟通记录</div>
+        <button class="btn btn-outline btn-sm" onclick="exportCommRecords()">📥 导出全部</button>
+      </div>
+      <div id="savedCommList"></div>
+    </div>
+  </div>
+
+  <!-- 通话录音 -->
+  <div class="panel" id="panel-call">
+    <!-- 通话场景选择 + 录音 -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title"><span class="emoji">📞</span>通话录音 & 内容整理</div>
+      </div>
+      <p style="color:var(--text-light);font-size:13px;margin-bottom:16px;">
+        📌 微信语音电话、腾讯会议、电话通话时，选择场景并开始录音。录音自动转文字后，可选择导出为<b>大纲、思维导图、表格、文档</b>等格式。
+      </p>
+
+      <!-- 场景选择 -->
+      <div style="margin-bottom:18px;">
+        <label style="font-size:13px;color:var(--text-light);display:block;margin-bottom:8px;font-weight:500;">📞 选择通话场景</label>
+        <div id="callScenePicker" style="display:flex;gap:8px;flex-wrap:wrap;"></div>
+      </div>
+
+      <!-- 通话信息 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px;">
+        <div>
+          <label style="font-size:13px;color:var(--text-light);display:block;margin-bottom:6px;">👤 通话对象</label>
+          <input type="text" id="callWith" placeholder="如：张总 / 客户王经理" style="width:100%;padding:10px 14px;border:1.5px solid var(--border);border-radius:10px;font-size:14px;outline:none;background:#fff;">
+        </div>
+        <div>
+          <label style="font-size:13px;color:var(--text-light);display:block;margin-bottom:6px;">📋 通话主题</label>
+          <input type="text" id="callTopic" placeholder="如：Q3方案讨论" style="width:100%;padding:10px 14px;border:1.5px solid var(--border);border-radius:10px;font-size:14px;outline:none;background:#fff;">
+        </div>
+      </div>
+
+      <!-- 录音控制 -->
+      <div class="recorder-box">
+        <button class="rec-btn" id="callRecBtn" onclick="toggleCallRecord()">🎤</button>
+        <div class="rec-status" id="callRecStatus">点击开始录音（通话时开启免提效果更好）</div>
+        <div class="rec-timer" id="callRecTimer" style="display:none;">00:00</div>
+      </div>
+
+      <!-- 转写文字 -->
+      <label style="display:block;font-size:13px;color:var(--text-light);margin-bottom:8px;font-weight:500;">📝 通话转写内容（录音识别后自动填充，也可手动粘贴）：</label>
+      <textarea class="text-input-area" id="callTranscript" placeholder="录音识别后的文字会显示在这里，也可直接粘贴通话内容..."></textarea>
+
+      <!-- 导出格式选择 -->
+      <div style="margin-top:16px;padding:16px;background:#f3f7f3;border-radius:12px;">
+        <label style="font-size:14px;color:var(--primary-dark);display:block;margin-bottom:10px;font-weight:600;">📥 选择导出格式</label>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;">
+          <button class="btn btn-primary" onclick="exportCallContent('outline')" style="padding:12px;">📋 大纲</button>
+          <button class="btn btn-primary" onclick="exportCallContent('mindmap')" style="padding:12px;">🧠 思维导图</button>
+          <button class="btn btn-primary" onclick="exportCallContent('table')" style="padding:12px;">📊 表格</button>
+          <button class="btn btn-primary" onclick="exportCallContent('document')" style="padding:12px;">📄 文档</button>
+          <button class="btn btn-primary" onclick="exportCallContent('mubu')" style="padding:12px;">🔀 幕布</button>
+          <button class="btn btn-outline" onclick="exportCallContent('meeting')" style="padding:12px;">💾 存为会议记录</button>
+        </div>
+      </div>
+
+      <div style="margin-top:12px;padding:10px 14px;background:#fff8e1;border-radius:8px;font-size:12px;color:#8a6d3b;line-height:1.6;">
+        💡 <b>通话录音技巧：</b>① 微信语音通话时开启<b>免提</b>；② 腾讯会议用电脑端时可直接录音；③ 手机通话需开免提放近麦克风；④ 录音时尽量保持环境安静。
+      </div>
+    </div>
+
+    <!-- 历史通话记录 -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title"><span class="emoji">🗂️</span>通话录音记录</div>
+        <button class="btn btn-outline btn-sm" onclick="exportAllCallRecords()">📥 导出全部</button>
+      </div>
+      <div id="callRecordList"></div>
+    </div>
+  </div>
+
+</div>
+
+
+<!-- 会议弹窗 -->
+<div class="modal-overlay" id="meetingModal">
+  <div class="modal">
+    <h3>📝 新增/编辑会议记录</h3>
+    <input type="hidden" id="meetingId">
+    <label>会议主题</label>
+    <input type="text" id="meetingTitleInput" placeholder="如：Q3产品规划评审会">
+    <label>日期</label>
+    <input type="date" id="meetingDateInput">
+    <label>参会人员</label>
+    <input type="text" id="meetingAttendeesInput" placeholder="如：张总、李经理、青青">
+    <label>会议内容</label>
+    <textarea id="meetingContentInput" placeholder="记录会议讨论内容、决策事项、待办事项等..." style="min-height:140px;"></textarea>
+    <label>关键结论/Action项</label>
+    <textarea id="meetingSummaryInput" placeholder="提炼会议关键结论和后续待办..." style="min-height:80px;"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-outline" onclick="closeModal('meetingModal')">取消</button>
+      <button class="btn btn-primary" onclick="saveMeeting()">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- 提醒弹窗 -->
+<div class="modal-overlay" id="reminderAlertModal" style="z-index:1500;">
+  <div class="modal" style="border-top:6px solid var(--primary);">
+    <h3 style="color:var(--primary);">🔔 叮！重点事项提醒</h3>
+    <div id="reminderAlertBody"></div>
+    <div class="modal-actions">
+      <button class="btn btn-outline" onclick="snoozeReminder()">💤 稍后5分钟</button>
+      <button class="btn btn-outline" onclick="closeReminderAlert();playReminderSound(document.getElementById('reminderSound').value);">🔁 再响一次</button>
+      <button class="btn btn-primary" onclick="closeReminderAlert()">知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============ 数据存储 ============ */
+const STORAGE_KEY = 'qingqing_workbench_v1';
+let state = {
+  daily: [],
+  weekly: [],
+  monthly: [],
+  persons: [],
+  meetings: [],
+  commRecords: [],
+  callRecords: []
+};
+
+function loadState() {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) state = { ...state, ...JSON.parse(saved) };
+  } catch(e) { console.warn('加载失败', e); }
+  // 如果是首次使用，添加示例数据
+  if (state.daily.length === 0 && state.weekly.length === 0 && state.monthly.length === 0) {
+    seedDemoData();
+  }
+}
+function saveState() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+}
+function seedDemoData() {
+  const today = new Date().toISOString().slice(0,10);
+  state.daily = [
+    { id: uid(), text: '回复昨日未处理的工作邮件', priority: 'high', done: false, created: today },
+    { id: uid(), text: '准备下午3点会议的材料', priority: 'high', done: false, created: today },
+    { id: uid(), text: '跟进合同审批进度', priority: 'mid', done: true, created: today }
+  ];
+  state.weekly = [
+    { id: uid(), text: '完成Q3工作总结报告', priority: 'high', done: false, created: today },
+    { id: uid(), text: '与市场部对齐下月活动方案', priority: 'mid', done: false, created: today }
+  ];
+  state.monthly = [
+    { id: uid(), text: '推进年度项目里程碑节点', priority: 'high', done: false, created: today },
+    { id: uid(), text: '完成团队月度1on1沟通', priority: 'mid', done: false, created: today }
+  ];
+  saveState();
+}
+
+function uid() { return Date.now().toString(36) + Math.random().toString(36).slice(2,7); }
+
+/* ============ Tab 切换 ============ */
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('panel-' + btn.dataset.tab).classList.add('active');
+  });
+});
+
+/* ============ 日期显示 ============ */
+function updateDate() {
+  const now = new Date();
+  const days = ['周日','周一','周二','周三','周四','周五','周六'];
+  const str = `${now.getFullYear()}年${now.getMonth()+1}月${now.getDate()}日 ${days[now.getDay()]}`;
+  document.getElementById('headerDate').textContent = '📅 ' + str;
+}
+
+/* ============ 任务管理 ============ */
+function addTask(type) {
+  const input = document.getElementById(type + '-input');
+  const prioritySel = document.getElementById(type + '-priority');
+  const text = input.value.trim();
+  if (!text) { toast('请输入任务内容', 'error'); return; }
+  state[type].push({
+    id: uid(),
+    text: text,
+    priority: prioritySel ? prioritySel.value : 'mid',
+    done: false,
+    created: new Date().toISOString().slice(0,10)
+  });
+  input.value = '';
+  saveState();
+  renderTasks(type);
+  toast('任务已添加 ✓', 'success');
+}
+
+function toggleTask(type, id) {
+  const t = state[type].find(x => x.id === id);
+  if (t) { t.done = !t.done; saveState(); renderTasks(type); updateGlobalProgress(); }
+}
+
+function deleteTask(type, id) {
+  state[type] = state[type].filter(x => x.id !== id);
+  saveState();
+  renderTasks(type);
+  toast('任务已删除', 'success');
+}
+
+function clearDoneTasks(type) {
+  const before = state[type].length;
+  state[type] = state[type].filter(x => !x.done);
+  saveState();
+  renderTasks(type);
+  toast(`已清除 ${before - state[type].length} 项已完成任务`, 'success');
+}
+
+function renderTasks(type) {
+  const list = document.getElementById('list-' + type);
+  const stats = document.getElementById(type + 'Stats');
+  const tasks = state[type];
+  if (!tasks.length) {
+    list.innerHTML = '<div class="empty-state"><span class="emoji">📋</span>暂无任务，点击下方添加你的第一个任务吧～</div>';
+    stats.innerHTML = '';
+    return;
+  }
+  // 排序：未完成在前，按优先级
+  const pOrder = { high: 0, mid: 1, low: 2 };
+  const sorted = [...tasks].sort((a,b) => {
+    if (a.done !== b.done) return a.done ? 1 : -1;
+    return pOrder[a.priority] - pOrder[b.priority];
+  });
+  const done = tasks.filter(t => t.done).length;
+  stats.innerHTML = `
+    <div class="stat-chip">共 <b>${tasks.length}</b> 项</div>
+    <div class="stat-chip">已完成 <b>${done}</b> 项</div>
+    <div class="stat-chip">待完成 <b>${tasks.length - done}</b> 项</div>
+    <div class="stat-chip">完成率 <b>${tasks.length ? Math.round(done/tasks.length*100) : 0}%</b></div>
+  `;
+  list.innerHTML = sorted.map(t => `
+    <li class="task-item ${t.done ? 'done' : ''}">
+      <div class="task-checkbox ${t.done ? 'checked' : ''}" onclick="toggleTask('${type}','${t.id}')"></div>
+      <div class="task-content">
+        <div class="task-text">${escapeHtml(t.text)}</div>
+        <div class="task-meta">
+          <span class="tag priority-${t.priority}">${t.priority==='high'?'🔴 高':t.priority==='mid'?'🟡 中':'🟢 低'}</span>
+          <span>📅 ${t.created}</span>
+        </div>
+      </div>
+      <div class="task-actions">
+        <button onclick="deleteTask('${type}','${t.id}')" title="删除">🗑️</button>
+      </div>
+    </li>
+  `).join('');
+  updateGlobalProgress();
+}
+
+function updateGlobalProgress() {
+  const all = [...state.daily];
+  if (!all.length) { document.getElementById('globalProgress').style.width='0%'; document.getElementById('progressText').textContent='今日进度：0%'; return; }
+  const done = all.filter(t => t.done).length;
+  const pct = Math.round(done / all.length * 100);
+  document.getElementById('globalProgress').style.width = pct + '%';
+  document.getElementById('progressText').textContent = `今日进度：${pct}%（${done}/${all.length}）`;
+}
+
+/* ============ 会议记录 ============ */
+function openMeetingModal(id) {
+  if (id) {
+    const m = state.meetings.find(x => x.id === id);
+    document.getElementById('meetingId').value = m.id;
+    document.getElementById('meetingTitleInput').value = m.title;
+    document.getElementById('meetingDateInput').value = m.date;
+    document.getElementById('meetingAttendeesInput').value = m.attendees || '';
+    document.getElementById('meetingContentInput').value = m.content || '';
+    document.getElementById('meetingSummaryInput').value = m.summary || '';
+  } else {
+    document.getElementById('meetingId').value = '';
+    document.getElementById('meetingTitleInput').value = '';
+    document.getElementById('meetingDateInput').value = new Date().toISOString().slice(0,10);
+    document.getElementById('meetingAttendeesInput').value = '';
+    document.getElementById('meetingContentInput').value = '';
+    document.getElementById('meetingSummaryInput').value = '';
+  }
+  document.getElementById('meetingModal').classList.add('show');
+}
+function saveMeeting() {
+  const id = document.getElementById('meetingId').value;
+  const data = {
+    title: document.getElementById('meetingTitleInput').value.trim(),
+    date: document.getElementById('meetingDateInput').value,
+    attendees: document.getElementById('meetingAttendeesInput').value.trim(),
+    content: document.getElementById('meetingContentInput').value.trim(),
+    summary: document.getElementById('meetingSummaryInput').value.trim()
+  };
+  if (!data.title) { toast('请输入会议主题', 'error'); return; }
+  if (id) {
+    const m = state.meetings.find(x => x.id === id);
+    Object.assign(m, data);
+  } else {
+    state.meetings.unshift({ id: uid(), ...data });
+  }
+  saveState();
+  renderMeetings();
+  closeModal('meetingModal');
+  toast('会议记录已保存 ✓', 'success');
+}
+function deleteMeeting(id) {
+  if (!confirm('确认删除该会议记录？')) return;
+  state.meetings = state.meetings.filter(x => x.id !== id);
+  saveState();
+  renderMeetings();
+  toast('已删除', 'success');
+}
+function renderMeetings() {
+  const list = document.getElementById('meetingList');
+  if (!state.meetings.length) {
+    list.innerHTML = '<div class="empty-state"><span class="emoji">📝</span>暂无会议记录，点击右上角新增</div>';
+    return;
+  }
+  list.innerHTML = state.meetings.map(m => `
+    <div class="meeting-item">
+      <div class="meeting-header">
+        <div>
+          <div class="meeting-title">📌 ${escapeHtml(m.title)}</div>
+          ${m.attendees ? `<div class="meeting-attendees">👥 ${escapeHtml(m.attendees)}</div>` : ''}
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="meeting-date">📅 ${m.date || ''}</span>
+          <button class="btn btn-outline btn-sm" onclick="openMeetingModal('${m.id}')">编辑</button>
+          <button class="btn btn-danger btn-sm" onclick="deleteMeeting('${m.id}')">删除</button>
+        </div>
+      </div>
+      ${m.content ? `<div class="meeting-content">${escapeHtml(m.content)}</div>` : ''}
+      ${m.summary ? `<div class="meeting-summary">🎯 <b>关键结论/Action：</b>${escapeHtml(m.summary)}</div>` : ''}
+    </div>
+  `).join('');
+}
+
+/* ============ 微信沟通整理 ============ */
+function autoParseComm() {
+  const text = document.getElementById('commInput').value.trim();
+  const resultBox = document.getElementById('commResult');
+  const clearBtn = document.getElementById('commClearBtn');
+
+  if (!text) {
+    resultBox.style.display = 'none';
+    clearBtn.style.display = 'none';
+    return;
+  }
+  clearBtn.style.display = 'block';
+
+  const parsed = smartParseChat(text);
+  resultBox.style.display = 'block';
+
+  if (!parsed.persons.length) {
+    resultBox.innerHTML = `
+      <div style="background:#fff3cd;padding:14px;border-radius:10px;border-left:4px solid var(--warning);">
+        <div style="font-weight:600;margin-bottom:6px;">⚠️ 未能自动识别人物</div>
+        <div style="font-size:13px;color:var(--text-light);line-height:1.7;">
+          可能原因：聊天记录格式不规范。请确保每条消息以「<b>名字：</b>」开头。<br>
+          你也可以直接点下方按钮，把全部内容当作一条记录保存：
+        </div>
+        <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-primary btn-sm" onclick="saveCommRecord('未分类', ${JSON.stringify(text).replace(/"/g,'&quot;')})">📚 全部存为记录</button>
+          <button class="btn btn-outline btn-sm" onclick="sendToMindmap(${JSON.stringify(text).replace(/"/g,'&quot;')})">🧠 生成思维导图</button>
+        </div>
+      </div>`;
+    return;
+  }
+
+  // 生成整理结果
+  const totalMsgs = parsed.persons.reduce((s,p) => s + p.messages.length, 0);
+  let html = `
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px;">
+      <div class="stat-chip">识别 <b>${parsed.persons.length}</b> 位参与者</div>
+      <div class="stat-chip">共 <b>${totalMsgs}</b> 条消息</div>
+      ${parsed.dates.length ? `<div class="stat-chip">📅 ${parsed.dates.join(' / ')}</div>` : ''}
+    </div>
+  `;
+
+  // 关键信息提取
+  if (parsed.keyPoints.length) {
+    html += `
+      <div style="background:#edf7f0;border-radius:10px;padding:14px;margin-bottom:14px;border-left:4px solid var(--success);">
+        <div style="font-weight:600;color:var(--primary-dark);margin-bottom:8px;">🎯 自动提取的关键信息</div>
+        <ul style="font-size:13px;line-height:1.9;padding-left:18px;color:var(--text);">
+          ${parsed.keyPoints.map(k => `<li>${escapeHtml(k)}</li>`).join('')}
+        </ul>
+      </div>`;
+  }
+  if (parsed.todos.length) {
+    html += `
+      <div style="background:#fff8e1;border-radius:10px;padding:14px;margin-bottom:14px;border-left:4px solid var(--warning);">
+        <div style="font-weight:600;color:#8a6d3b;margin-bottom:8px;">📋 发现的待办/任务</div>
+        <ul style="font-size:13px;line-height:1.9;padding-left:18px;color:var(--text);">
+          ${parsed.todos.map(k => `<li>${escapeHtml(k)}</li>`).join('')}
+        </ul>
+      </div>`;
+  }
+
+  // 按人物展示
+  html += '<h4 style="margin-bottom:10px;color:var(--primary);">👥 按人物整理</h4>';
+  html += parsed.persons.map(p => `
+    <div class="person-block">
+      <h5>👤 ${escapeHtml(p.name)} <span style="font-weight:400;color:var(--text-light);font-size:12px;">（${p.messages.length} 条发言）</span></h5>
+      <div style="font-size:13px;line-height:1.8;max-height:200px;overflow-y:auto;">
+        ${p.messages.map(m => `<div style="padding:3px 0;border-bottom:1px dashed #eee;">${escapeHtml(m)}</div>`).join('')}
+      </div>
+      <div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;">
+        <button class="btn btn-primary btn-sm" onclick="saveCommRecord('${escapeHtml(p.name)}', ${JSON.stringify(p.messages.join('\n')).replace(/"/g,'&quot;')})">💾 存为记录</button>
+        <button class="btn btn-outline btn-sm" onclick="saveCommRecord('${escapeHtml(p.name)}', ${JSON.stringify(p.messages.join('\n')).replace(/"/g,'&quot;')})">📚 存为记录</button>
+        <button class="btn btn-outline btn-sm" onclick="sendToMindmap(${JSON.stringify('【'+p.name+'的沟通】\n'+p.messages.join('\n')).replace(/"/g,'&quot;')})">🧠 生成导图</button>
+      </div>
+    </div>
+  `).join('');
+
+  // 全局操作
+  html += `
+    <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;">
+      <button class="btn-add" onclick="sendToMindmap(${JSON.stringify(text).replace(/"/g,'&quot;')})">🧠 全部内容生成思维导图</button>
+      <button class="btn btn-outline" onclick="saveCommRecord('全部记录', ${JSON.stringify(text).replace(/"/g,'&quot;')})">📚 全部存为记录</button>
+    </div>
+  `;
+
+  resultBox.innerHTML = html;
+  toast(`已整理 ${parsed.persons.length} 位参与者、${totalMsgs} 条消息`, 'success');
+}
+
+function clearCommInput() {
+  document.getElementById('commInput').value = '';
+  document.getElementById('commResult').style.display = 'none';
+  document.getElementById('commClearBtn').style.display = 'none';
+}
+
+// 跳转到通话录音页并填充内容
+function sendToMindmap(content) {
+  document.querySelector('[data-tab="call"]').click();
+  document.getElementById('callTranscript').value = content;
+  document.getElementById('callTranscript').scrollIntoView({behavior:'smooth'});
+  toast('已跳转到通话录音页，可选择导出格式 📞', 'success');
+}
+
+// 智能解析微信聊天记录
+function smartParseChat(text) {
+  const persons = {};
+  const dates = [];
+  const keyPoints = [];
+  const todos = [];
+  const allMessages = [];
+
+  // 预处理：统一换行符，去除多余空行
+  text = text.replace(/\r\n/g, '\n').replace(/\r/g, '\n');
+  const lines = text.split('\n');
+
+  // 微信合并转发的格式通常：
+  // "张三 2024/01/15 10:30"  或 "张三 10:30"  作为头部，下一行是消息内容
+  // 也有简单的 "张三：内容" 格式
+
+  // 系统消息关键词（忽略）
+  const systemKws = ['撤回了一条消息','以上是打招呼的','你已添加了','现在可以开始','发出了红包','领取了你的红包','拍一拍','以下为新消息','—————',' invited ',' joined the group'];
+
+  // 判断是否为合并转发格式（有日期时间行）
+  const dateLinePattern = /^([^\n]{1,30})\s+\d{4}[\/\-\.]\d{1,2}[\/\-\.]\d{1,2}(\s+\d{1,2}:\d{2}(:\d{2})?)?\s*$/;
+  const timeOnlyPattern = /^([^\n]{1,30})\s+\d{1,2}:\d{2}\s*$/;
+
+  let isForwardFormat = lines.some(l => dateLinePattern.test(l.trim()) || timeOnlyPattern.test(l.trim()));
+
+  if (isForwardFormat) {
+    // 合并转发格式：人名+时间行，后面跟内容行
+    let currentUser = null;
+    let currentMsgs = [];
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i].trim();
+      if (!line) continue;
+      if (systemKws.some(kw => line.includes(kw))) continue;
+
+      const dateMatch = line.match(dateLinePattern);
+      const timeMatch = line.match(timeOnlyPattern);
+      const match = dateMatch || timeMatch;
+
+      if (match) {
+        // 保存上一个用户的消息
+        if (currentUser && currentMsgs.length) {
+          const msg = currentMsgs.join(' ').trim();
+          if (msg) {
+            if (!persons[currentUser]) persons[currentUser] = [];
+            persons[currentUser].push(msg);
+            allMessages.push({name: currentUser, text: msg});
+            extractKeyInfo(msg, keyPoints, todos);
+          }
+        }
+        currentUser = match[1].trim();
+        currentMsgs = [];
+        if (dateMatch) {
+          const d = line.replace(match[1], '').trim();
+          if (d && !dates.includes(d)) dates.push(d);
+        }
+      } else if (currentUser) {
+        // 内容行
+        if (!systemKws.some(kw => line.includes(kw))) {
+          currentMsgs.push(line);
+        }
+      }
+    }
+    // 最后一条
+    if (currentUser && currentMsgs.length) {
+      const msg = currentMsgs.join(' ').trim();
+      if (msg) {
+        if (!persons[currentUser]) persons[currentUser] = [];
+        persons[currentUser].push(msg);
+        allMessages.push({name: currentUser, text: msg});
+        extractKeyInfo(msg, keyPoints, todos);
+      }
+    }
+  } else {
+    // 简单格式：每行 "名字：内容" 或 "名字: 内容"
+    // 也处理一行的多种情况
+    const pattern = /^【?([^\n【】：:]{1,20})】?\s*[：:]\s*(.+)$/;
+    lines.forEach(line => {
+      const trimmed = line.trim();
+      if (!trimmed) return;
+      if (systemKws.some(kw => trimmed.includes(kw))) return;
+      const match = trimmed.match(pattern);
+      if (match) {
+        const name = match[1].trim();
+        const content = match[2].trim();
+        if (!persons[name]) persons[name] = [];
+        persons[name].push(content);
+        allMessages.push({name, text: content});
+        extractKeyInfo(content, keyPoints, todos);
+      }
+    });
+  }
+
+  // 如果两种都没匹配到，尝试更宽松的解析
+  const personList = Object.entries(persons).map(([name, messages]) => ({ name, messages }));
+  if (!personList.length) {
+    // 尝试按常见分隔符分割
+    const segPattern = /([^\n【】：:]{2,15})[：:]\s*([^\n]+)/g;
+    let m;
+    while ((m = segPattern.exec(text)) !== null) {
+      const name = m[1].trim();
+      const content = m[2].trim();
+      if (!persons[name]) persons[name] = [];
+      persons[name].push(content);
+      allMessages.push({name, text: content});
+      extractKeyInfo(content, keyPoints, todos);
+    }
+  }
+
+  const finalPersons = Object.entries(persons).map(([name, messages]) => ({ name, messages }));
+
+  // 去重关键信息
+  return {
+    persons: finalPersons,
+    dates: dates.slice(0, 3),
+    keyPoints: [...new Set(keyPoints)].slice(0, 6),
+    todos: [...new Set(todos)].slice(0, 5)
+  };
+}
+
+// 从消息中提取关键信息和待办
+function extractKeyInfo(text, keyPoints, todos) {
+  // 待办关键词
+  const todoKws = ['需要','记得','别忘了','跟进','确认','安排','提交','发送','准备','完成','处理','回复','提醒','检查','核对','更新','推进','协调'];
+  // 关键决策关键词
+  const decisionKws = ['决定','确认','同意','已经','定了','最终','方案是','结论','那就','不然就','所以'];
+  // 时间关键词
+  const timeKws = ['今天','明天','后天','下周','本周','月底','周一','周二','周三','周四','周五','周六','周日','上午','下午','几点'];
+
+  todoKws.forEach(kw => {
+    if (text.includes(kw)) {
+      // 截取关键词所在句子的片段
+      const idx = text.indexOf(kw);
+      const snippet = text.substring(Math.max(0, idx), Math.min(text.length, idx + 40));
+      if (snippet.length > 3) todos.push(snippet);
+    }
+  });
+  decisionKws.forEach(kw => {
+    if (text.includes(kw)) {
+      const idx = text.indexOf(kw);
+      const snippet = text.substring(Math.max(0, idx), Math.min(text.length, idx + 50));
+      if (snippet.length > 3) keyPoints.push(snippet);
+    }
+  });
+  timeKws.forEach(kw => {
+    if (text.includes(kw) && text.length > 4) {
+      keyPoints.push('⏰ 涉及时间：' + text.substring(0, 50));
+    }
+  });
+}
+
+function saveCommRecord(name, content) {
+  state.commRecords.unshift({ id: uid(), name, content, date: new Date().toISOString().slice(0,10) });
+  saveState();
+  renderSavedComm();
+  toast('已保存到沟通记录', 'success');
+}
+function deleteCommRecord(id) {
+  state.commRecords = state.commRecords.filter(x => x.id !== id);
+  saveState();
+  renderSavedComm();
+}
+function renderSavedComm() {
+  const list = document.getElementById('savedCommList');
+  if (!state.commRecords.length) {
+    list.innerHTML = '<div class="empty-state"><span class="emoji">📚</span>暂无保存的沟通记录</div>';
+    return;
+  }
+  list.innerHTML = state.commRecords.map(r => `
+    <div class="comm-item" style="padding-right:30px;">
+      <div class="comm-date">📅 ${r.date} · 👤 ${escapeHtml(r.name)}</div>
+      <div style="white-space:pre-wrap;margin-top:4px;">${escapeHtml(r.content)}</div>
+      <button class="del-mini" onclick="deleteCommRecord('${r.id}')">✕</button>
+    </div>
+  `).join('');
+}
+function exportCommRecords() {
+  if (!state.commRecords.length) { toast('暂无记录可导出', 'error'); return; }
+  let txt = '青青的微信沟通记录整理\n生成时间：' + new Date().toLocaleString() + '\n\n';
+  state.commRecords.forEach(r => {
+    txt += `━━━━━━━━━━━━━━━━━━\n【${r.name}】 ${r.date}\n${r.content}\n\n`;
+  });
+  downloadText('微信沟通记录.txt', txt);
+  toast('已导出', 'success');
+}
+
+/* ============ 文本分析（思维导图核心算法，通话录音导出也使用） ============ */
+
+function analyzeTextToTree(text) {
+  // 分句
+  const sentences = text.split(/[。\n！？!?\.;；]+/).map(s => s.trim()).filter(s => s.length > 1);
+  const allWords = sentences.join('');
+
+  // 主题识别
+  const topicKeywords = {
+    '项目推进': ['项目','进度','里程碑','交付','上线','开发','排期','迭代'],
+    '会议安排': ['会议','开会','讨论','评审','对齐','同步','参会'],
+    '任务待办': ['需要','要求','必须','应该','待办','跟进','负责','完成','执行','安排'],
+    '人员协作': ['张','李','王','刘','陈','总','经理','部门','团队','同事','谁'],
+    '时间节点': ['明天','今天','下周','本周','月底','周五','周一','日期','前','之前','deadline'],
+    '问题风险': ['问题','风险','担心','影响','导致','如果','万一','阻塞','卡'],
+    '决策结论': ['决定','确认','同意','通过','方案','结论','最终','拍板'],
+    '财务数据': ['预算','成本','金额','报价','合同','收入','支出','费用']
+  };
+  // 统计每个主题的关键词命中
+  const topicScores = {};
+  Object.entries(topicKeywords).forEach(([topic, kws]) => {
+    let score = 0;
+    kws.forEach(kw => {
+      const re = new RegExp(kw, 'g');
+      const m = allWords.match(re);
+      if (m) score += m.length;
+    });
+    if (score > 0) topicScores[topic] = score;
+  });
+  // 取前4-6个主题
+  const topics = Object.entries(topicScores)
+    .sort((a,b) => b[1] - a[1])
+    .slice(0, 6)
+    .map(([t]) => t);
+
+  // 如果没匹配到主题，按句意分组
+  if (!topics.length) {
+    // 简单按句子顺序分组
+    const groups = {};
+    sentences.slice(0, 8).forEach((s, i) => {
+      const g = `要点${i+1}`;
+      groups[g] = [s];
+    });
+    return { root: '内容提炼', children: Object.entries(groups).map(([k,v]) => ({ name: k, children: v.map(x => ({name:x})) })) };
+  }
+
+  // 为每个主题找相关句子
+  const tree = { root: '内容提炼', children: [] };
+  topics.forEach(topic => {
+    const kws = topicKeywords[topic];
+    const related = sentences.filter(s => kws.some(kw => s.includes(kw)));
+    // 去重并取前4条
+    const unique = [...new Set(related)].slice(0, 4);
+    if (unique.length) {
+      tree.children.push({
+        name: topic,
+        children: unique.map(s => ({ name: s }))
+      });
+    }
+  });
+
+  // 未归类的关键句子
+  const categorized = new Set(tree.children.flatMap(c => c.children.map(c2 => c2.name)));
+  const uncategorized = sentences.filter(s => !categorized.has(s)).slice(0, 3);
+  if (uncategorized.length) {
+    tree.children.push({ name: '其他要点', children: uncategorized.map(s => ({name:s})) });
+  }
+  return tree;
+}
+
+/* ============ 重点事项提醒 ============ */
+let reminderEnabled = false;
+let reminderCheckInterval = null;
+let lastTriggeredDate = '';
+let audioCtx = null;
+let soundBuffers = {}; // 预生成的铃声音频缓冲
+let reminderAutoHideTimer = null;
+
+function saveReminderSetting() {
+  const setting = {
+    time: document.getElementById('reminderTime').value,
+    sound: document.getElementById('reminderSound').value,
+    content: document.getElementById('reminderContent').value,
+    enabled: reminderEnabled
+  };
+  localStorage.setItem('qingqing_reminder', JSON.stringify(setting));
+}
+
+function loadReminderSetting() {
+  try {
+    const saved = JSON.parse(localStorage.getItem('qingqing_reminder') || '{}');
+    if (saved.time) document.getElementById('reminderTime').value = saved.time;
+    if (saved.sound) document.getElementById('reminderSound').value = saved.sound;
+    if (saved.content) document.getElementById('reminderContent').value = saved.content;
+    if (saved.enabled) {
+      // 延迟恢复，等音频上下文初始化
+      setTimeout(() => { if (!reminderEnabled) enableReminder(true); }, 500);
+    }
+  } catch(e) {}
+}
+
+// 初始化音频上下文（必须在用户手势中调用）
+function initAudioContext() {
+  if (audioCtx) return;
+  try {
+    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    preGenerateSounds();
+  } catch(e) { console.warn('AudioContext init failed', e); }
+}
+
+// 预生成所有铃声的音频 buffer（避免运行时合成被浏览器拦截）
+function preGenerateSounds() {
+  if (!audioCtx) return;
+  const sounds = getSoundConfig();
+  Object.keys(sounds).forEach(key => {
+    soundBuffers[key] = generateSoundBuffer(sounds[key]);
+  });
+}
+
+function getSoundConfig() {
+  return {
+    bell:    { freqs: [880, 1108, 1318], dur: 0.4, gap: 0.15, type: 'sine', repeat: 2 },
+    chime:   { freqs: [659, 784, 988], dur: 0.6, gap: 0.2, type: 'sine', repeat: 1 },
+    ding:    { freqs: [1000, 1200], dur: 0.25, gap: 0.1, type: 'sine', repeat: 3 },
+    alarm:   { freqs: [600, 800], dur: 0.15, gap: 0.08, type: 'square', repeat: 5 },
+    birds:   { freqs: [1200, 1600, 1400, 1800], dur: 0.12, gap: 0.06, type: 'sine', repeat: 3 },
+    water:   { freqs: [400, 300, 500], dur: 0.2, gap: 0.1, type: 'sine', repeat: 2 },
+    piano:   { freqs: [523, 659, 784, 1046], dur: 0.5, gap: 0.05, type: 'triangle', repeat: 1 },
+    soft:    { freqs: [523, 659], dur: 0.8, gap: 0.1, type: 'sine', repeat: 1 }
+  };
+}
+
+// 生成铃声的 AudioBuffer
+function generateSoundBuffer(s) {
+  const sampleRate = audioCtx.sampleRate;
+  const totalDur = s.repeat * s.freqs.length * (s.dur + s.gap);
+  const numSamples = Math.ceil(totalDur * sampleRate);
+  const buffer = audioCtx.createBuffer(1, numSamples, sampleRate);
+  const data = buffer.getChannelData(0);
+
+  for (let r = 0; r < s.repeat; r++) {
+    s.freqs.forEach((freq, i) => {
+      const startSample = Math.floor((r * s.freqs.length * (s.dur + s.gap) + i * (s.dur + s.gap)) * sampleRate);
+      const durSamples = Math.floor(s.dur * sampleRate);
+      for (let j = 0; j < durSamples && startSample + j < numSamples; j++) {
+        const t = j / sampleRate;
+        // 包络：快速上升 + 指数衰减
+        const envelope = Math.min(1, t / 0.01) * Math.exp(-t * 4);
+        data[startSample + j] += Math.sin(2 * Math.PI * freq * t) * envelope * 0.3;
+      }
+    });
+  }
+  return buffer;
+}
+
+// 播放预生成的铃声 buffer
+function playReminderSound(type) {
+  if (!audioCtx) initAudioContext();
+  if (!audioCtx) { console.warn('无音频上下文'); return; }
+  if (audioCtx.state === 'suspended') {
+    audioCtx.resume().then(() => actuallyPlaySound(type));
+  } else {
+    actuallyPlaySound(type);
+  }
+}
+
+function actuallyPlaySound(type) {
+  const buf = soundBuffers[type] || soundBuffers['bell'];
+  if (!buf) {
+    // 如果预生成没有，实时生成
+    preGenerateSounds();
+    if (!soundBuffers[type]) return;
+  }
+  const source = audioCtx.createBufferSource();
+  source.buffer = soundBuffers[type] || soundBuffers['bell'];
+  const gainNode = audioCtx.createGain();
+  gainNode.gain.value = 1.0;
+  source.connect(gainNode);
+  gainNode.connect(audioCtx.destination);
+  source.start(0);
+  // 连续播放3次，确保听到
+  setTimeout(() => {
+    const s2 = audioCtx.createBufferSource();
+    s2.buffer = soundBuffers[type] || soundBuffers['bell'];
+    s2.connect(audioCtx.destination);
+    s2.start(0);
+  }, 1200);
+  setTimeout(() => {
+    const s3 = audioCtx.createBufferSource();
+    s3.buffer = soundBuffers[type] || soundBuffers['bell'];
+    s3.connect(audioCtx.destination);
+    s3.start(0);
+  }, 2400);
+}
+
+function previewSound() {
+  if (!audioCtx) initAudioContext();
+  if (!audioCtx) { toast('浏览器不支持音频播放', 'error'); return; }
+  if (audioCtx.state === 'suspended') audioCtx.resume();
+  const sound = document.getElementById('reminderSound').value;
+  playReminderSound(sound);
+  toast('试听中...', 'success');
+}
+
+function toggleReminder() {
+  if (reminderEnabled) {
+    disableReminder();
+  } else {
+    enableReminder(false);
+  }
+}
+
+function enableReminder(silent) {
+  // 必须在用户手势中初始化音频
+  initAudioContext();
+  if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+
+  // 请求通知权限（用于后台提醒）
+  if ('Notification' in window && Notification.permission === 'default') {
+    Notification.requestPermission();
+  }
+
+  saveReminderSetting();
+  reminderEnabled = true;
+  lastTriggeredDate = '';
+  checkReminder();
+  reminderCheckInterval = setInterval(checkReminder, 15000); // 每15秒检查
+
+  document.getElementById('reminderToggleBtn').textContent = '关闭提醒';
+  document.getElementById('reminderToggleBtn').classList.remove('btn-outline');
+  document.getElementById('reminderToggleBtn').classList.add('btn-danger');
+  const t = document.getElementById('reminderTime').value;
+  document.getElementById('reminderStatus').textContent = '✅ 已开启 · ' + t;
+  document.getElementById('reminderStatus').style.color = 'var(--success)';
+
+  if (!silent) toast('提醒已开启，将在 ' + t + ' 提醒你', 'success');
+}
+
+function disableReminder() {
+  reminderEnabled = false;
+  clearInterval(reminderCheckInterval);
+  clearTimeout(reminderAutoHideTimer);
+  document.getElementById('reminderToggleBtn').textContent = '开启提醒';
+  document.getElementById('reminderToggleBtn').classList.remove('btn-danger');
+  document.getElementById('reminderToggleBtn').classList.add('btn-outline');
+  document.getElementById('reminderStatus').textContent = '⏸ 未开启';
+  document.getElementById('reminderStatus').style.color = 'var(--text-light)';
+  saveReminderSetting();
+  toast('提醒已关闭', 'success');
+}
+
+function checkReminder() {
+  if (!reminderEnabled) return;
+  const now = new Date();
+  const currentTime = String(now.getHours()).padStart(2,'0') + ':' + String(now.getMinutes()).padStart(2,'0');
+  const today = now.toISOString().slice(0,10);
+  const targetTime = document.getElementById('reminderTime').value;
+  const content = document.getElementById('reminderContent').value.trim();
+
+  // 同一天只触发一次，且当前时间 >= 目标时间
+  if (currentTime === targetTime && lastTriggeredDate !== today) {
+    lastTriggeredDate = today;
+    triggerReminder(content || '该处理重点事项了！');
+  }
+
+  // 也检查是否错过了（比如页面刚恢复，时间已过但今天没触发过）
+  // 仅在页面可见时补救触发
+  if (!document.hidden && lastTriggeredDate !== today && currentTime > targetTime && targetTime) {
+    const nowMin = now.getHours() * 60 + now.getMinutes();
+    const [th, tm] = targetTime.split(':').map(Number);
+    const targetMin = th * 60 + tm;
+    // 错过不超过5分钟，补救触发
+    if (nowMin - targetMin <= 5 && nowMin - targetMin >= 0) {
+      lastTriggeredDate = today;
+      triggerReminder(content || '该处理重点事项了！');
+    }
+  }
+}
+
+function triggerReminder(content) {
+  const sound = document.getElementById('reminderSound').value;
+
+  // 1. 播放铃声（无论前后台都尝试）
+  playReminderSound(sound);
+
+  // 2. 振动（手机端）
+  if (navigator.vibrate) {
+    navigator.vibrate([300, 100, 300, 100, 300]);
+  }
+
+  // 3. 检测页面是否在前台
+  const isPageHidden = document.hidden;
+
+  if (isPageHidden || !document.hasFocus()) {
+    // 后台/失焦：发系统通知（弹到手机通知栏）
+    sendSystemNotification(content);
+  }
+
+  // 4. 同时显示应用内弹窗（10秒自动消失）
+  showReminderModal(content);
+}
+
+// 发送系统通知（后台时弹到手机通知栏）
+function sendSystemNotification(content) {
+  if (!('Notification' in window)) return;
+
+  const title = '🔔 青青的重点事项提醒';
+  const lines = content.split('\n').filter(l => l.trim());
+  const body = lines.length > 1
+    ? lines.slice(0, 3).map(l => '📌 ' + l.trim()).join('\n') + (lines.length > 3 ? '\n...' : '')
+    : content;
+
+  const options = {
+    body: body,
+    icon: 'icon-192.png',
+    badge: 'icon-192.png',
+    tag: 'qingqing-reminder',
+    renotify: true,
+    requireInteraction: false,
+    silent: false,
+    vibrate: [300, 100, 300, 100, 300]
+  };
+
+  if (Notification.permission === 'granted') {
+    const notif = new Notification(title, options);
+    notif.onclick = function() {
+      window.focus();
+      this.close();
+    };
+    // 10秒后自动关闭通知
+    setTimeout(() => { try { notif.close(); } catch(e) {} }, 10000);
+  } else if (Notification.permission !== 'denied') {
+    Notification.requestPermission().then(permission => {
+      if (permission === 'granted') {
+        const notif = new Notification(title, options);
+        notif.onclick = function() { window.focus(); this.close(); };
+        setTimeout(() => { try { notif.close(); } catch(e) {} }, 10000);
+      }
+    });
+  }
+}
+
+function showReminderModal(content) {
+  const lines = content.split('\n').filter(l => l.trim());
+  const items = lines.map(l => `<li style="padding:8px 0;border-bottom:1px solid var(--border);font-size:15px;">📌 ${escapeHtml(l.trim())}</li>`).join('');
+  const overlay = document.getElementById('reminderAlertModal');
+  document.getElementById('reminderAlertBody').innerHTML = `
+    <div style="font-size:14px;color:var(--text-light);margin-bottom:12px;">⏰ ${new Date().toLocaleTimeString()} · 重点事项提醒</div>
+    <ul style="list-style:none;padding:0;">${items}</ul>
+    <div style="text-align:center;margin-top:10px;font-size:12px;color:var(--text-light);">⏳ 10秒后自动关闭</div>
+  `;
+  overlay.classList.add('show');
+
+  // 10秒后自动关闭
+  clearTimeout(reminderAutoHideTimer);
+  reminderAutoHideTimer = setTimeout(() => {
+    overlay.classList.remove('show');
+  }, 10000);
+}
+
+/* ============ 工具函数 ============ */
+function closeModal(id) { document.getElementById(id).classList.remove('show'); }
+function closeReminderAlert() { document.getElementById('reminderAlertModal').classList.remove('show'); }
+
+function snoozeReminder() {
+  closeReminderAlert();
+  const now = new Date();
+  const snoozeTime = new Date(now.getTime() + 5 * 60000); // 5分钟后
+  const snoozeStr = String(snoozeTime.getHours()).padStart(2,'0') + ':' + String(snoozeTime.getMinutes()).padStart(2,'0');
+  document.getElementById('reminderTime').value = snoozeStr;
+  lastTriggeredDate = ''; // 重置，允许5分钟后再次触发
+  saveReminderSetting();
+  toast('已设置稍后提醒 · ' + snoozeStr, 'success');
+}
+
+/* ============ 通话录音 ============ */
+let callRecognition = null;
+let isCallRecording = false;
+let callRecStartTime = 0;
+let callRecTimerInterval = null;
+let currentCallScene = 'wechat';
+
+const callScenes = [
+  { id: 'wechat',  icon: '💬', name: '微信语音' },
+  { id: 'tencent', icon: '🖥️', name: '腾讯会议' },
+  { id: 'phone',   icon: '📱', name: '电话通话' },
+  { id: 'other',   icon: '🎙️', name: '其他通话' }
+];
+
+function renderCallScenes() {
+  const picker = document.getElementById('callScenePicker');
+  picker.innerHTML = callScenes.map(s => `
+    <div onclick="selectCallScene('${s.id}')" style="padding:10px 16px;border-radius:10px;cursor:pointer;font-size:14px;transition:all 0.2s;border:1.5px solid var(--border);background:#fff;${s.id===currentCallScene?'border-color:var(--primary);background:var(--primary);color:#fff;':''}" id="scene-${s.id}">
+      ${s.icon} ${s.name}
+    </div>
+  `).join('');
+}
+function selectCallScene(id) {
+  currentCallScene = id;
+  renderCallScenes();
+}
+
+function toggleCallRecord() {
+  if (isCallRecording) stopCallRecord();
+  else startCallRecord();
+}
+
+function startCallRecord() {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) {
+    toast('浏览器不支持语音识别，请用Chrome/Edge，或直接粘贴通话内容', 'error');
+    return;
+  }
+  callRecognition = new SR();
+  callRecognition.lang = 'zh-CN';
+  callRecognition.continuous = true;
+  callRecognition.interimResults = true;
+
+  let finalText = document.getElementById('callTranscript').value;
+
+  callRecognition.onresult = (event) => {
+    let interim = '';
+    for (let i = event.resultIndex; i < event.results.length; i++) {
+      const t = event.results[i][0].transcript;
+      if (event.results[i].isFinal) {
+        finalText += t + '\n';
+      } else {
+        interim += t;
+      }
+    }
+    document.getElementById('callTranscript').value = finalText + (interim ? '【识别中...】' + interim : '');
+  };
+  callRecognition.onerror = (e) => {
+    toast('录音出错：' + e.error, 'error');
+    stopCallRecord();
+  };
+  callRecognition.onend = () => {
+    if (isCallRecording) { try { callRecognition.start(); } catch(e) {} }
+  };
+
+  try {
+    callRecognition.start();
+    isCallRecording = true;
+    document.getElementById('callRecBtn').classList.add('recording');
+    document.getElementById('callRecBtn').textContent = '⏹';
+    const sceneName = callScenes.find(s => s.id === currentCallScene).name;
+    document.getElementById('callRecStatus').textContent = '🔴 ' + sceneName + '录音中... 点击停止';
+    document.getElementById('callRecTimer').style.display = 'block';
+    callRecStartTime = Date.now();
+    callRecTimerInterval = setInterval(() => {
+      const s = Math.floor((Date.now() - callRecStartTime) / 1000);
+      const mm = String(Math.floor(s/60)).padStart(2,'0');
+      const ss = String(s%60).padStart(2,'0');
+      document.getElementById('callRecTimer').textContent = mm + ':' + ss;
+    }, 1000);
+    toast('通话录音已开始', 'success');
+  } catch(e) {
+    toast('启动录音失败，请检查麦克风权限', 'error');
+  }
+}
+
+function stopCallRecord() {
+  isCallRecording = false;
+  if (callRecognition) { try { callRecognition.stop(); } catch(e) {} }
+  clearInterval(callRecTimerInterval);
+  document.getElementById('callRecBtn').classList.remove('recording');
+  document.getElementById('callRecBtn').textContent = '🎤';
+  document.getElementById('callRecStatus').textContent = '⏹ 录音已停止，可选择下方导出格式';
+  document.getElementById('callRecTimer').style.display = 'none';
+}
+
+/* ============ 通话内容多格式导出 ============ */
+function exportCallContent(format) {
+  const text = document.getElementById('callTranscript').value.trim();
+  if (!text) { toast('没有通话内容，请先录音或粘贴', 'error'); return; }
+
+  const callWith = document.getElementById('callWith').value.trim() || '未填写';
+  const callTopic = document.getElementById('callTopic').value.trim() || '未填写';
+  const sceneName = callScenes.find(s => s.id === currentCallScene).name;
+  const now = new Date();
+  const dateStr = now.toLocaleString();
+
+  switch(format) {
+    case 'outline':   exportCallOutline(text, callWith, callTopic, sceneName, dateStr); break;
+    case 'mindmap':   exportCallMindmap(text, callWith, callTopic, sceneName, dateStr); break;
+    case 'table':     exportCallTable(text, callWith, callTopic, sceneName, dateStr); break;
+    case 'document':  exportCallDocument(text, callWith, callTopic, sceneName, dateStr); break;
+    case 'mubu':      exportCallMubu(text, dateStr); break;
+    case 'meeting':   saveCallToMeeting(text, callWith, callTopic, sceneName, dateStr); break;
+  }
+}
+
+// 大纲格式
+function exportCallOutline(text, callWith, topic, scene, dateStr) {
+  const tree = analyzeTextToTree(text);
+  let outline = `通话内容大纲\n`;
+  outline += `━━━━━━━━━━━━━━━━━━━━\n`;
+  outline += `📞 通话场景：${scene}\n`;
+  outline += `👤 通话对象：${callWith}\n`;
+  outline += `📋 通话主题：${topic}\n`;
+  outline += `🕐 时间：${dateStr}\n`;
+  outline += `━━━━━━━━━━━━━━━━━━━━\n\n`;
+  outline += `${tree.root}\n`;
+  tree.children.forEach(branch => {
+    outline += `  ├─ ${branch.name}\n`;
+    branch.children.forEach((leaf, i) => {
+      outline += `  │   ${i === branch.children.length-1 ? '└─' : '├─'} ${leaf.name}\n`;
+    });
+  });
+  outline += `\n━━━━━━━━━━━━━━━━━━━━\n生成时间：${new Date().toLocaleString()}`;
+  downloadText('通话大纲.txt', outline);
+  saveCallRecord(text, callWith, topic, scene, dateStr, '大纲');
+  toast('大纲已导出 📋', 'success');
+}
+
+// 思维导图格式（OPML兼容 + 文本缩进）
+function exportCallMindmap(text, callWith, topic, scene, dateStr) {
+  const tree = analyzeTextToTree(text);
+  let mm = `通话思维导图\n━━━━━━━━━━━━━━━━━━━━\n`;
+  mm += `📞 ${scene} | 👤 ${callWith} | 📋 ${topic}\n🕐 ${dateStr}\n━━━━━━━━━━━━━━━━━━━━\n\n`;
+  mm += `${tree.root}\n`;
+  tree.children.forEach(branch => {
+    mm += `\t├─ ${branch.name}\n`;
+    branch.children.forEach(leaf => {
+      mm += `\t\t├─ ${leaf.name}\n`;
+    });
+  });
+  downloadText('通话思维导图.txt', mm);
+  saveCallRecord(text, callWith, topic, scene, dateStr, '思维导图');
+  toast('思维导图已导出 🧠', 'success');
+}
+
+// 表格格式（Markdown表格 + CSV）
+function exportCallTable(text, callWith, topic, scene, dateStr) {
+  const tree = analyzeTextToTree(text);
+  let csv = `分类,要点内容,详情\n`;
+  let md = `## 通话内容表格\n\n`;
+  md += `| 分类 | 要点内容 | 详情 |\n|------|---------|------|\n`;
+  tree.children.forEach(branch => {
+    branch.children.forEach((leaf, i) => {
+      const detail = leaf.name.length > 50 ? leaf.name.substring(0,50) + '...' : leaf.name;
+      md += `| ${branch.name} | ${i===0?'✓':''} | ${detail.replace(/\|/g,'/')} |\n`;
+      csv += `"${branch.name}","${i===0?'✓':''}","${detail.replace(/"/g,'""')}"\n`;
+    });
+  });
+  md += `\n---\n📞 ${scene} | 👤 ${callWith} | 📋 ${topic} | 🕐 ${dateStr}`;
+  downloadText('通话内容表格.md', md);
+  saveCallRecord(text, callWith, topic, scene, dateStr, '表格');
+  toast('表格已导出(Markdown格式) 📊', 'success');
+}
+
+// 文档格式（结构化文档）
+function exportCallDocument(text, callWith, topic, scene, dateStr) {
+  const tree = analyzeTextToTree(text);
+  let doc = `# 通话记录文档\n\n`;
+  doc += `## 基本信息\n\n`;
+  doc += `- **通话场景**：${scene}\n`;
+  doc += `- **通话对象**：${callWith}\n`;
+  doc += `- **通话主题**：${topic}\n`;
+  doc += `- **通话时间**：${dateStr}\n\n`;
+  doc += `## 通话原内容\n\n`;
+  doc += `${text}\n\n`;
+  doc += `## 内容提炼\n\n`;
+  tree.children.forEach(branch => {
+    doc += `### ${branch.name}\n\n`;
+    branch.children.forEach(leaf => {
+      doc += `- ${leaf.name}\n`;
+    });
+    doc += `\n`;
+  });
+  doc += `---\n\n> 文档由青青的工作台自动生成 · ${new Date().toLocaleString()}`;
+  downloadText('通话记录文档.md', doc);
+  saveCallRecord(text, callWith, topic, scene, dateStr, '文档');
+  toast('文档已导出(Markdown) 📄', 'success');
+}
+
+// 幕布格式（缩进大纲，直接粘贴到幕布）
+function exportCallMubu(text, dateStr) {
+  const tree = analyzeTextToTree(text);
+  let mubu = tree.root + '\n';
+  tree.children.forEach(branch => {
+    mubu += '\t' + branch.name + '\n';
+    branch.children.forEach(leaf => {
+      mubu += '\t\t' + leaf.name + '\n';
+    });
+  });
+  navigator.clipboard.writeText(mubu).then(() => {
+    toast('✅ 已复制！打开幕布新建文档 Ctrl+V 粘贴', 'success');
+  }).catch(() => {
+    downloadText('通话-幕布格式.txt', mubu);
+    toast('已下载，复制内容粘贴到幕布', 'success');
+  });
+  downloadText('通话-幕布格式.txt', mubu);
+}
+
+// 存为会议记录
+function saveCallToMeeting(text, callWith, topic, scene, dateStr) {
+  const tree = analyzeTextToTree(text);
+  const summary = tree.children.map(c => `【${c.name}】${c.children.map(x=>x.name).join('；')}`).join('\n');
+  state.meetings.unshift({
+    id: uid(),
+    title: `📞 ${scene}·${topic}（${callWith}）`,
+    date: new Date().toISOString().slice(0,10),
+    attendees: callWith,
+    content: text,
+    summary: summary
+  });
+  saveState();
+  renderMeetings();
+  saveCallRecord(text, callWith, topic, scene, dateStr, '会议记录');
+  toast('已存为会议记录 ✓', 'success');
+}
+
+// 保存通话记录
+function saveCallRecord(text, callWith, topic, scene, dateStr, exportFormat) {
+  state.callRecords.unshift({
+    id: uid(),
+    scene, callWith, topic, dateStr,
+    content: text,
+    exportFormat,
+    created: new Date().toISOString()
+  });
+  saveState();
+  renderCallRecords();
+}
+
+function deleteCallRecord(id) {
+  if (!confirm('确认删除该通话记录？')) return;
+  state.callRecords = state.callRecords.filter(x => x.id !== id);
+  saveState();
+  renderCallRecords();
+  toast('已删除', 'success');
+}
+
+function renderCallRecords() {
+  const list = document.getElementById('callRecordList');
+  if (!state.callRecords.length) {
+    list.innerHTML = '<div class="empty-state"><span class="emoji">🗂️</span>暂无通话录音记录</div>';
+    return;
+  }
+  list.innerHTML = state.callRecords.map(r => `
+    <div class="meeting-item" style="border-left-color:var(--accent);">
+      <div class="meeting-header">
+        <div>
+          <div class="meeting-title">📞 ${escapeHtml(r.scene)} · ${escapeHtml(r.topic)}</div>
+          <div class="meeting-attendees">👤 ${escapeHtml(r.callWith)} | 🕐 ${r.dateStr} | 📥 ${r.exportFormat}</div>
+        </div>
+        <div style="display:flex;gap:6px;">
+          <button class="btn btn-outline btn-sm" onclick="viewCallRecord('${r.id}')">查看</button>
+          <button class="btn btn-danger btn-sm" onclick="deleteCallRecord('${r.id}')">删除</button>
+        </div>
+      </div>
+      <div class="meeting-content">${escapeHtml(r.content.substring(0, 200))}${r.content.length > 200 ? '...' : ''}</div>
+    </div>
+  `).join('');
+}
+
+function viewCallRecord(id) {
+  const r = state.callRecords.find(x => x.id === id);
+  if (!r) return;
+  // 跳转到通话录音页并填充
+  document.querySelector('[data-tab="call"]').click();
+  document.getElementById('callWith').value = r.callWith;
+  document.getElementById('callTopic').value = r.topic;
+  document.getElementById('callTranscript').value = r.content;
+  const scene = callScenes.find(s => s.name === r.scene);
+  if (scene) { currentCallScene = scene.id; renderCallScenes(); }
+  toast('已加载到编辑区', 'success');
+}
+
+function exportAllCallRecords() {
+  if (!state.callRecords.length) { toast('暂无记录可导出', 'error'); return; }
+  let txt = '青青的通话录音记录\n━━━━━━━━━━━━━━━━━━━━\n\n';
+  state.callRecords.forEach((r, i) => {
+    txt += `【${i+1}】${r.scene} · ${r.topic}\n`;
+    txt += `👤 ${r.callWith} | 🕐 ${r.dateStr} | 📥 ${r.exportFormat}\n`;
+    txt += `${r.content}\n\n─────────────────────\n\n`;
+  });
+  downloadText('通话记录全集.txt', txt);
+  toast('已导出全部通话记录', 'success');
+}
+function escapeHtml(str) {
+  if (!str) return '';
+  return String(str).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+function toast(msg, type) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.className = 'toast show ' + (type || '');
+  clearTimeout(window._toastTimer);
+  window._toastTimer = setTimeout(() => t.classList.remove('show'), 2500);
+}
+function downloadText(filename, content) {
+  const blob = new Blob([content], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+// 点击弹窗外关闭
+document.querySelectorAll('.modal-overlay').forEach(o => {
+  o.addEventListener('click', e => { if (e.target === o) o.classList.remove('show'); });
+});
+
+/* ============ 数据导出/导入（电脑 ↔ 手机同步） ============ */
+function exportAllData() {
+  const data = {
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    state: state
+  };
+  const json = JSON.stringify(data, null, 2);
+  const blob = new Blob([json], {type: 'application/json'});
+
+  // 方式1：下载文件
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = '青青工作台备份_' + new Date().toISOString().slice(0,10) + '.json';
+  a.click();
+  URL.revokeObjectURL(a.href);
+
+  // 方式2：复制到剪贴板（手机传电脑方便）
+  navigator.clipboard.writeText(json).then(() => {
+    toast('✅ 已下载 + 已复制到剪贴板！可直接粘贴发给另一台设备', 'success');
+  }).catch(() => {
+    toast('✅ 已下载备份文件！发送到另一台设备导入即可', 'success');
+  });
+}
+
+function importAllData(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    try {
+      const data = JSON.parse(e.target.result);
+      if (!data.state) {
+        toast('❌ 无效的备份文件', 'error');
+        return;
+      }
+
+      // 询问合并还是覆盖
+      const currentCount = state.daily.length + state.weekly.length + state.monthly.length + state.meetings.length + state.commRecords.length + state.callRecords.length;
+      const importCount = (data.state.daily?.length || 0) + (data.state.weekly?.length || 0) + (data.state.monthly?.length || 0) + (data.state.meetings?.length || 0) + (data.state.commRecords?.length || 0) + (data.state.callRecords?.length || 0);
+
+      const action = confirm(
+        '📥 发现 ' + importCount + ' 条数据（当前有 ' + currentCount + ' 条）\n\n' +
+        '点「确定」= 合并导入（新旧数据合并）\n' +
+        '点「取消」= 覆盖导入（替换全部数据）'
+      );
+
+      if (action) {
+        // 合并：新数据追加
+        mergeState(data.state);
+      } else {
+        // 覆盖
+        state = data.state;
+        saveState();
+      }
+
+      // 刷新所有页面
+      renderTasks('daily');
+      renderTasks('weekly');
+      renderTasks('monthly');
+      renderMeetings();
+      renderSavedComm();
+      renderCallRecords();
+      updateGlobalProgress();
+      loadReminderSetting();
+
+      toast('✅ 已导入 ' + importCount + ' 条数据！', 'success');
+    } catch(err) {
+      toast('❌ 文件解析失败，请确认是备份文件', 'error');
+    }
+  };
+  reader.readAsText(file);
+  event.target.value = ''; // 允许重复选同一个文件
+}
+
+function mergeState(newState) {
+  // 合并：同名任务/会议不重复加
+  ['daily','weekly','monthly'].forEach(type => {
+    if (newState[type]) {
+      const existingTexts = new Set(state[type].map(t => t.text));
+      newState[type].forEach(t => {
+        if (!existingTexts.has(t.text)) {
+          state[type].push({...t, id: uid()});
+        }
+      });
+    }
+  });
+  if (newState.meetings) {
+    const existingTitles = new Set(state.meetings.map(m => m.title));
+    newState.meetings.forEach(m => {
+      if (!existingTitles.has(m.title)) {
+        state.meetings.push({...m, id: uid()});
+      }
+    });
+  }
+  if (newState.commRecords) {
+    newState.commRecords.forEach(r => {
+      state.commRecords.push({...r, id: uid()});
+    });
+  }
+  if (newState.callRecords) {
+    newState.callRecords.forEach(r => {
+      state.callRecords.push({...r, id: uid()});
+    });
+  }
+  saveState();
+}
+
+/* ============ 初始化 ============ */
+loadState();
+updateDate();
+loadReminderSetting();
+renderTasks('daily');
+renderTasks('weekly');
+renderTasks('monthly');
+renderMeetings();
+renderSavedComm();
+renderCallScenes();
+renderCallRecords();
+updateGlobalProgress();
+</script>
+</body>
+</html>
